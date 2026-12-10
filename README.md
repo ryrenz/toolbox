@@ -33,7 +33,7 @@ A personal productivity web app featuring **Chinese-English bidirectional transl
 | Dictionary | Free Dictionary API + DeepSeek fallback |
 | Transcription | Whisper API |
 | Storage | localStorage (MVP) |
-| Deployment | Vercel |
+| Deployment | None — the Vercel deployment (`translator.ryrenz.com`) was retired on 2026-09-06; run locally |
 
 ## Getting Started
 
@@ -45,7 +45,7 @@ A personal productivity web app featuring **Chinese-English bidirectional transl
 ### Setup
 
 ```bash
-git clone https://github.com/scinttt/toolbox.git
+git clone https://github.com/ryrenz/toolbox.git
 cd toolbox
 npm install
 ```
